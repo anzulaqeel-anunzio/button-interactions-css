@@ -1,0 +1,89 @@
+/* Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel */
+
+/* 
+ * Developed for Anunzio International by Anzul Aqeel
+ * Contact +971545822608 or +971585515742
+ */
+
+.btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #3b82f6;
+    color: white;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Interaction: Scale */
+.btn-scale:hover {
+    transform: scale(1.05);
+}
+
+.btn-scale:active {
+    transform: scale(0.95);
+}
+
+/* Interaction: Glow */
+.btn-glow:hover {
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.6);
+}
+
+/* Interaction: Slide (Underline effect) */
+.btn-slide {
+    background: transparent;
+    color: #3b82f6;
+    border: 2px solid #3b82f6;
+    z-index: 1;
+}
+
+.btn-slide::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #3b82f6;
+    transition: width 0.3s ease;
+    z-index: -1;
+}
+
+.btn-slide:hover::before {
+    width: 100%;
+}
+
+.btn-slide:hover {
+    color: white;
+}
+
+/* Interaction: Jelly (Animation on hover) */
+.btn-jelly:hover {
+    animation: jelly 0.5s;
+}
+
+@keyframes jelly {
+
+    0%,
+    100% {
+        transform: scale(1, 1);
+    }
+
+    25% {
+        transform: scale(0.9, 1.1);
+    }
+
+    50% {
+        transform: scale(1.1, 0.9);
+    }
+
+    75% {
+        transform: scale(0.95, 1.05);
+    }
+}
+
+/* Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel */
